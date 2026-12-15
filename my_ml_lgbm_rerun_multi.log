@@ -1,0 +1,31 @@
+19922 training, 2505 validation, 2573 testing
+Models: XGB, LGBM, HGB, ET, CatBoost, TabPFN
+TabPFN: device=auto subsample=None n_estimators=auto multi_label=True
+Evaluating 3 feature sets with 1 workers.
+  mfcc | XGB (140 features, cached)
+  mfcc | LGBM (140 features)
+    score=12.24% time=5.6s
+  mfcc | ET (140 features, cached)
+  mfcc | CatBoost (140 features, cached)
+  mfcc | TabPFN (140 features, cached)
+finished mfcc
+  mfcc/contrast/chroma/centroid/tonnetz | XGB (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | LGBM (322 features)
+    score=13.41% time=6.5s
+  mfcc/contrast/chroma/centroid/tonnetz | ET (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | CatBoost (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | TabPFN (322 features, cached)
+finished mfcc/contrast/chroma/centroid/tonnetz
+  mfcc/contrast/chroma/centroid/zcr | XGB (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | LGBM (287 features)
+    score=14.15% time=6.2s
+  mfcc/contrast/chroma/centroid/zcr | ET (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | CatBoost (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | TabPFN (287 features, cached)
+finished mfcc/contrast/chroma/centroid/zcr
+
+=== multi-label results ===
+mfcc                                          TabPFN   14.03%
+mfcc/contrast/chroma/centroid/tonnetz         TabPFN   15.04%
+mfcc/contrast/chroma/centroid/zcr             TabPFN   15.55%
+Overall best: TabPFN on mfcc/contrast/chroma/centroid/zcr

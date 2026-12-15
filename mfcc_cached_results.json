@@ -1,0 +1,11 @@
+{
+  "test_loss": 2.0329813957214355,
+  "test_accuracy": 0.45528772473335266,
+  "train_samples": 19909,
+  "val_samples": 2504,
+  "test_samples": 2572,
+  "epochs": 20,
+  "batch_size": 16,
+  "workers": 8,
+  "cache": "/disk_code/code/fma_modified/data/mfcc_medium.npy"
+}

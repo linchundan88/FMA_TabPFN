@@ -1,0 +1,47 @@
+# Dependencies for the FMA code, installed in the Python 3.13 conda
+# environment named "fma".
+#
+# Versions are given as minimum compatible releases rather than exact pins,
+# so that pip can resolve the newest release that satisfies each requirement.
+# All lower bounds below provide Python 3.13 support.
+#
+#   conda create -n fma python=3.13 pip
+#   conda activate fma
+#   pip install --upgrade pip setuptools wheel
+#   pip install -r requirements.txt
+#
+# System tools (install with the OS package manager, not pip):
+#   ffmpeg     audio decoding (features.py and utils.FfmpegLoader)
+#   graphviz   rendering the genre hierarchy with pydot
+
+# Core scientific stack
+numpy>=2.1          # first numpy release with Python 3.13 wheels
+pandas>=2.2.3
+scipy>=1.14.1
+matplotlib>=3.9.2
+seaborn>=0.13.2
+scikit-learn>=1.5.2
+
+# Deep learning (baselines.py)
+tensorflow>=2.20    # first TensorFlow release supporting Python 3.13
+keras>=3.0
+
+# Audio loading and feature extraction
+librosa>=0.11
+numba>=0.61         # Python 3.13 support for librosa's JIT backend
+audioread>=3.0
+pydub>=0.25
+mutagen>=1.47
+
+# Interactive / notebook tooling (IPython.display, ipywidgets, Jupyter)
+notebook>=7.2
+ipykernel>=6.29
+ipywidgets>=8.1
+ipython>=8.27
+
+# Utilities
+requests>=2.32
+pydot>=3.0
+tqdm>=4.66
+python-dotenv>=1.0
+setuptools>=75

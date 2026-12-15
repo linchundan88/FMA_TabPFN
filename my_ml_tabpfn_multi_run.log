@@ -1,0 +1,52 @@
+19922 training, 2505 validation, 2573 testing
+Models: XGB, LGBM, HGB, ET, CatBoost, TabPFN
+TabPFN: device=auto subsample=None n_estimators=auto multi_label=True
+Evaluating 3 feature sets with 1 workers.
+  mfcc | XGB (140 features, cached)
+  mfcc | LGBM (140 features, cached)
+  mfcc | ET (140 features, cached)
+  mfcc | CatBoost (140 features, cached)
+  mfcc | TabPFN (140 features)
+    TabPFN multi-label: fitting 151 labels
+    TabPFN multi-label: 25/151 labels
+    TabPFN multi-label: 50/151 labels
+    TabPFN multi-label: 75/151 labels
+    TabPFN multi-label: 100/151 labels
+    TabPFN multi-label: 125/151 labels
+    TabPFN multi-label: 150/151 labels
+    score=14.03% time=1875.3s
+finished mfcc
+  mfcc/contrast/chroma/centroid/tonnetz | XGB (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | LGBM (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | ET (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | CatBoost (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | TabPFN (322 features)
+    TabPFN multi-label: fitting 151 labels
+    TabPFN multi-label: 25/151 labels
+    TabPFN multi-label: 50/151 labels
+    TabPFN multi-label: 75/151 labels
+    TabPFN multi-label: 100/151 labels
+    TabPFN multi-label: 125/151 labels
+    TabPFN multi-label: 150/151 labels
+    score=15.04% time=3367.3s
+finished mfcc/contrast/chroma/centroid/tonnetz
+  mfcc/contrast/chroma/centroid/zcr | XGB (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | LGBM (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | ET (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | CatBoost (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | TabPFN (287 features)
+    TabPFN multi-label: fitting 151 labels
+    TabPFN multi-label: 25/151 labels
+    TabPFN multi-label: 50/151 labels
+    TabPFN multi-label: 75/151 labels
+    TabPFN multi-label: 100/151 labels
+    TabPFN multi-label: 125/151 labels
+    TabPFN multi-label: 150/151 labels
+    score=15.55% time=3067.7s
+finished mfcc/contrast/chroma/centroid/zcr
+
+=== multi-label results ===
+mfcc                                          TabPFN   14.03%
+mfcc/contrast/chroma/centroid/tonnetz         TabPFN   15.04%
+mfcc/contrast/chroma/centroid/zcr             TabPFN   15.55%
+Overall best: TabPFN on mfcc/contrast/chroma/centroid/zcr

@@ -1,0 +1,214 @@
+19922 training, 2505 validation, 2573 testing
+Models: XGB, LGBM, HGB, ET
+Evaluating 18 feature sets with 8 workers.
+  rmse | XGB (7 features)  spectral_bandwidth | XGB (7 features)  spectral_centroid | XGB (7 features)
+
+
+  spectral_contrast | XGB (49 features)
+  chroma_stft | XGB (84 features)  chroma_cens | XGB (84 features)
+
+  chroma_cqt | XGB (84 features)
+  mfcc | XGB (140 features)
+    score=43.30% time=12.2s
+  spectral_bandwidth | LGBM (7 features)
+    score=46.99% time=12.1s
+  spectral_centroid | LGBM (7 features)
+    score=39.45% time=12.3s
+  rmse | LGBM (7 features)
+    score=36.46% time=12.4s
+  spectral_bandwidth | HGB (7 features)
+    score=45.36% time=12.3s
+  spectral_centroid | HGB (7 features)
+    score=38.52% time=12.4s
+  rmse | HGB (7 features)
+    score=39.49% time=1.8s
+  rmse | ET (7 features)
+    score=44.31% time=2.3s
+  spectral_bandwidth | ET (7 features)
+    score=46.06% time=3.1s
+  spectral_centroid | ET (7 features)
+    score=37.27% time=7.6s
+finished rmse
+  spectral_rolloff | XGB (7 features)
+    score=43.80% time=7.3s
+finished spectral_bandwidth
+  tonnetz | XGB (42 features)
+    score=45.63% time=7.3s
+finished spectral_centroid
+  zcr | XGB (7 features)
+    score=47.42% time=12.6s
+  spectral_rolloff | LGBM (7 features)
+    score=44.07% time=12.3s
+  zcr | LGBM (7 features)
+    score=54.88% time=53.5s
+  spectral_contrast | LGBM (49 features)
+    score=44.66% time=12.5s
+  spectral_rolloff | HGB (7 features)
+    score=36.61% time=12.5s
+  zcr | HGB (7 features)
+    score=47.42% time=1.7s
+  spectral_rolloff | ET (7 features)
+    score=44.97% time=2.4s
+  zcr | ET (7 features)
+    score=45.16% time=7.4s
+finished spectral_rolloff
+  mfcc/contrast | XGB (189 features)
+    score=42.79% time=7.3s
+finished zcr
+  mfcc/contrast/chroma | XGB (273 features)
+    score=42.71% time=46.5s
+  tonnetz | LGBM (42 features)
+    score=48.46% time=85.4s
+  chroma_stft | LGBM (84 features)
+    score=44.73% time=87.8s
+  chroma_cqt | LGBM (84 features)
+    score=53.79% time=34.6s
+  spectral_contrast | HGB (49 features)
+    score=43.84% time=96.8s
+  chroma_cens | LGBM (84 features)
+    score=54.84% time=13.3s
+  spectral_contrast | ET (49 features)
+    score=43.80% time=31.2s
+  tonnetz | HGB (42 features)
+    score=52.78% time=13.1s
+finished spectral_contrast
+  mfcc/contrast/centroid | XGB (196 features)
+    score=40.96% time=5.1s
+  tonnetz | ET (42 features)
+    score=41.43% time=12.6s
+finished tonnetz
+  mfcc/contrast/chroma/centroid | XGB (280 features)
+    score=36.14% time=49.0s
+  chroma_cqt | HGB (84 features)
+    score=48.19% time=51.4s
+  chroma_stft | HGB (84 features)
+    score=42.17% time=9.7s
+  chroma_cqt | ET (84 features)
+    score=41.62% time=57.8s
+  chroma_cens | HGB (84 features)
+    score=48.15% time=19.4s
+  chroma_stft | ET (84 features)
+    score=60.44% time=158.9s
+  mfcc | LGBM (140 features)
+    score=41.90% time=16.7s
+finished chroma_cqt
+  mfcc/contrast/chroma/centroid/tonnetz | XGB (322 features)
+    score=47.34% time=16.4s
+finished chroma_stft
+  mfcc/contrast/chroma/centroid/zcr | XGB (287 features)
+    score=40.58% time=22.6s
+  chroma_cens | ET (84 features)
+    score=40.34% time=17.8s
+finished chroma_cens
+  all_non-echonest | XGB (518 features)
+    score=29.73% time=77.3s
+  mfcc | HGB (140 features)
+    score=56.67% time=18.1s
+  mfcc | ET (140 features)
+    score=56.90% time=20.7s
+finished mfcc
+    score=62.46% time=215.8s
+  mfcc/contrast | LGBM (189 features)
+    score=62.77% time=222.9s
+  mfcc/contrast/centroid | LGBM (196 features)
+    score=62.07% time=307.1s
+  mfcc/contrast/chroma | LGBM (273 features)
+    score=31.36% time=108.1s
+  mfcc/contrast | HGB (189 features)
+    score=57.44% time=22.6s
+  mfcc/contrast | ET (189 features)
+    score=58.45% time=20.6s
+finished mfcc/contrast
+    score=62.38% time=315.3s
+  mfcc/contrast/chroma/centroid | LGBM (280 features)
+    score=61.68% time=140.9s
+  mfcc/contrast/centroid | HGB (196 features)
+    score=63.35% time=316.1s
+  mfcc/contrast/chroma/centroid/zcr | LGBM (287 features)
+    score=57.40% time=24.7s
+  mfcc/contrast/centroid | ET (196 features)
+    score=23.59% time=132.4s
+  mfcc/contrast/chroma | HGB (273 features)
+    score=62.46% time=353.6s
+  mfcc/contrast/chroma/centroid/tonnetz | LGBM (322 features)
+    score=58.76% time=19.3s
+finished mfcc/contrast/centroid
+    score=58.69% time=22.4s
+  mfcc/contrast/chroma | ET (273 features)
+    score=58.45% time=20.9s
+finished mfcc/contrast/chroma
+    score=22.77% time=135.2s
+  mfcc/contrast/chroma/centroid | HGB (280 features)
+    score=24.21% time=106.1s
+  mfcc/contrast/chroma/centroid/zcr | HGB (287 features)
+    score=59.04% time=22.8s
+  mfcc/contrast/chroma/centroid | ET (280 features)
+    score=58.30% time=19.8s
+  mfcc/contrast/chroma/centroid/zcr | ET (287 features)
+    score=57.99% time=19.9s
+finished mfcc/contrast/chroma/centroid
+    score=58.26% time=19.3s
+finished mfcc/contrast/chroma/centroid/zcr
+    score=36.14% time=139.8s
+  mfcc/contrast/chroma/centroid/tonnetz | HGB (322 features)
+    score=59.46% time=20.1s
+  mfcc/contrast/chroma/centroid/tonnetz | ET (322 features)
+    score=58.34% time=17.5s
+finished mfcc/contrast/chroma/centroid/tonnetz
+    score=62.81% time=497.4s
+  all_non-echonest | LGBM (518 features)
+    score=32.37% time=149.1s
+  all_non-echonest | HGB (518 features)
+    score=57.17% time=37.6s
+  all_non-echonest | ET (518 features)
+    score=58.06% time=21.3s
+finished all_non-echonest
+
+=== single-label results ===
+chroma_cens                                   XGB      43.84%
+chroma_cqt                                    XGB      44.73%
+chroma_stft                                   XGB      48.46%
+mfcc                                          XGB      60.44%
+rmse                                          HGB      39.49%
+spectral_bandwidth                            HGB      44.31%
+spectral_centroid                             XGB      46.99%
+spectral_contrast                             XGB      54.88%
+spectral_rolloff                              XGB      47.42%
+tonnetz                                       LGBM     43.80%
+zcr                                           HGB      44.97%
+mfcc/contrast                                 XGB      62.46%
+mfcc/contrast/chroma                          XGB      62.07%
+mfcc/contrast/centroid                        XGB      62.77%
+mfcc/contrast/chroma/centroid                 XGB      62.38%
+mfcc/contrast/chroma/centroid/tonnetz         XGB      62.46%
+mfcc/contrast/chroma/centroid/zcr             XGB      63.35%
+all_non-echonest                              XGB      62.81%
+Overall best: XGB on mfcc/contrast/chroma/centroid/zcr
+Evaluating 3 feature sets with 3 workers.
+  mfcc | XGB (140 features)
+  mfcc/contrast/chroma/centroid/zcr | XGB (287 features)
+  mfcc/contrast/chroma/centroid/tonnetz | XGB (322 features)
+    score=12.20% time=2.4s
+  mfcc | LGBM (140 features)
+    score=10.49% time=4.0s
+  mfcc | ET (140 features)
+    score=13.60% time=3.4s
+  mfcc/contrast/chroma/centroid/zcr | LGBM (287 features)
+    score=14.03% time=3.6s
+  mfcc/contrast/chroma/centroid/tonnetz | LGBM (322 features)
+    score=7.54% time=8.3s
+finished mfcc
+    score=11.15% time=4.1s
+  mfcc/contrast/chroma/centroid/zcr | ET (287 features)
+    score=10.84% time=4.2s
+  mfcc/contrast/chroma/centroid/tonnetz | ET (322 features)
+    score=7.54% time=7.8s
+finished mfcc/contrast/chroma/centroid/zcr
+    score=7.50% time=6.7s
+finished mfcc/contrast/chroma/centroid/tonnetz
+
+=== multi-label results ===
+mfcc                                          XGB      12.20%
+mfcc/contrast/chroma/centroid/tonnetz         XGB      14.03%
+mfcc/contrast/chroma/centroid/zcr             XGB      13.60%
+Overall best: XGB on mfcc/contrast/chroma/centroid/tonnetz

@@ -1,0 +1,124 @@
+Train (19909, 13, 2582) val (2504, 13, 2582) test (2572, 13, 2582), labels 151
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796552612.518050 1306809 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/stu/anaconda3/envs/fma/lib/python3.13/site-packages/keras/src/layers/reshaping/reshape.py:39: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+I0000 00:00:1796552614.161908 1306809 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 46501 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090, pci bus id: 0000:01:00.0, compute capability: 8.9
+Training multi-label MFCC ConvNet...
+Epoch 1/20
+I0000 00:00:1796552617.777182 1306809 service.cc:154] XLA service 0x561ed1ad3420 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1796552617.777217 1306809 service.cc:170]   StreamExecutor [0]: NVIDIA GeForce RTX 4090, Compute Capability 8.9 (Driver: 13.0.0[580.126.9]; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.29.0)
+I0000 00:00:1796552617.789669 1306809 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1796552617.891035 1306809 cuda_dnn.cc:442] Loaded cuDNN version 92900
+W0000 00:00:1796552618.159058 1307210 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1796552619.775104 1306809 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1796552622.611749 1307507 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_2', 36 bytes spill stores, 36 bytes spill loads
+
+1245/1245 - 7s - 6ms/step - accuracy: 0.0012 - loss: 0.6967 - val_accuracy: 0.0000e+00 - val_loss: 0.6897
+Epoch 2/20
+1245/1245 - 2s - 1ms/step - accuracy: 3.0137e-04 - loss: 0.6872 - val_accuracy: 0.0000e+00 - val_loss: 0.6845
+Epoch 3/20
+1245/1245 - 2s - 1ms/step - accuracy: 2.0091e-04 - loss: 0.6809 - val_accuracy: 0.0000e+00 - val_loss: 0.6766
+Epoch 4/20
+1245/1245 - 2s - 1ms/step - accuracy: 3.0137e-04 - loss: 0.6702 - val_accuracy: 0.0000e+00 - val_loss: 0.6620
+Epoch 5/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.0529 - loss: 0.4560 - val_accuracy: 0.1805 - val_loss: 0.0907
+Epoch 6/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.1891 - loss: 0.0792 - val_accuracy: 0.2017 - val_loss: 0.0774
+Epoch 7/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2079 - loss: 0.0729 - val_accuracy: 0.2240 - val_loss: 0.0743
+Epoch 8/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2197 - loss: 0.0708 - val_accuracy: 0.2368 - val_loss: 0.0728
+Epoch 9/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2277 - loss: 0.0696 - val_accuracy: 0.2456 - val_loss: 0.0717
+Epoch 10/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2375 - loss: 0.0687 - val_accuracy: 0.2512 - val_loss: 0.0709
+Epoch 11/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2441 - loss: 0.0681 - val_accuracy: 0.2560 - val_loss: 0.0703
+Epoch 12/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2503 - loss: 0.0676 - val_accuracy: 0.2600 - val_loss: 0.0699
+Epoch 13/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2534 - loss: 0.0673 - val_accuracy: 0.2620 - val_loss: 0.0695
+Epoch 14/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2556 - loss: 0.0670 - val_accuracy: 0.2692 - val_loss: 0.0692
+Epoch 15/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2599 - loss: 0.0667 - val_accuracy: 0.2692 - val_loss: 0.0690
+Epoch 16/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2630 - loss: 0.0665 - val_accuracy: 0.2704 - val_loss: 0.0688
+Epoch 17/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2655 - loss: 0.0664 - val_accuracy: 0.2744 - val_loss: 0.0686
+Epoch 18/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2678 - loss: 0.0663 - val_accuracy: 0.2740 - val_loss: 0.0685
+Epoch 19/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2695 - loss: 0.0661 - val_accuracy: 0.2756 - val_loss: 0.0684
+Epoch 20/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.2707 - loss: 0.0660 - val_accuracy: 0.2764 - val_loss: 0.0683
+I0000 00:00:1796552659.386231 1310005 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1796552659.717791 1310006 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot', 136 bytes spill stores, 68 bytes spill loads
+
+MFCC ConvNet: {'exact_match': 0.0015552099533437014, 'micro_f1': 0.007957100847604221, 'macro_f1': 0.0004314733598307966, 'hamming_loss': 0.014766770004016768, 'val_exact_match': 0.004792332268370607, 'final_train_accuracy': 0.2707318365573883, 'final_val_accuracy': 0.27635782957077026}
+/home/stu/anaconda3/envs/fma/lib/python3.13/site-packages/keras/src/layers/reshaping/reshape.py:39: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+Training multi-label MFCC MLP...
+Epoch 1/20
+I0000 00:00:1796552665.554082 1310400 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_22', 12 bytes spill stores, 12 bytes spill loads
+
+I0000 00:00:1796552665.580144 1310396 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_22', 12 bytes spill stores, 12 bytes spill loads
+
+I0000 00:00:1796552665.916433 1310399 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_4', 12 bytes spill stores, 12 bytes spill loads
+
+I0000 00:00:1796552666.678603 1310396 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_20', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1796552670.451890 1310716 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_6', 36 bytes spill stores, 36 bytes spill loads
+
+I0000 00:00:1796552670.751979 1310707 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot', 12 bytes spill stores, 12 bytes spill loads
+
+1245/1245 - 10s - 8ms/step - accuracy: 0.2794 - loss: 0.8876 - val_accuracy: 0.2831 - val_loss: 0.6914
+Epoch 2/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2850 - loss: 0.6904 - val_accuracy: 0.2831 - val_loss: 0.6895
+Epoch 3/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6884 - val_accuracy: 0.2831 - val_loss: 0.6875
+Epoch 4/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6865 - val_accuracy: 0.2831 - val_loss: 0.6856
+Epoch 5/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6845 - val_accuracy: 0.2831 - val_loss: 0.6837
+Epoch 6/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2850 - loss: 0.6826 - val_accuracy: 0.2831 - val_loss: 0.6818
+Epoch 7/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6807 - val_accuracy: 0.2831 - val_loss: 0.6799
+Epoch 8/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6788 - val_accuracy: 0.2831 - val_loss: 0.6780
+Epoch 9/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6769 - val_accuracy: 0.2831 - val_loss: 0.6761
+Epoch 10/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6750 - val_accuracy: 0.2831 - val_loss: 0.6742
+Epoch 11/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6731 - val_accuracy: 0.2831 - val_loss: 0.6724
+Epoch 12/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6713 - val_accuracy: 0.2835 - val_loss: 0.6705
+Epoch 13/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6694 - val_accuracy: 0.2835 - val_loss: 0.6687
+Epoch 14/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6676 - val_accuracy: 0.2835 - val_loss: 0.6668
+Epoch 15/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6657 - val_accuracy: 0.2835 - val_loss: 0.6650
+Epoch 16/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6639 - val_accuracy: 0.2835 - val_loss: 0.6632
+Epoch 17/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6621 - val_accuracy: 0.2835 - val_loss: 0.6613
+Epoch 18/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6602 - val_accuracy: 0.2835 - val_loss: 0.6595
+Epoch 19/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6584 - val_accuracy: 0.2835 - val_loss: 0.6577
+Epoch 20/20
+1245/1245 - 2s - 2ms/step - accuracy: 0.2851 - loss: 0.6566 - val_accuracy: 0.2835 - val_loss: 0.6559
+I0000 00:00:1796552722.145632 1313545 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_1', 64 bytes spill stores, 32 bytes spill loads
+
+I0000 00:00:1796552722.393901 1313554 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot', 104 bytes spill stores, 72 bytes spill loads
+
+I0000 00:00:1796552722.622475 1313553 subprocess_compilation.cc:349] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_dot_1', 8700 bytes spill stores, 8688 bytes spill loads
+
+MFCC MLP: {'exact_match': 0.0, 'micro_f1': 0.001682935038707506, 'macro_f1': 0.0051880513596415075, 'hamming_loss': 0.015274015634494762, 'val_exact_match': 0.0, 'final_train_accuracy': 0.2850971817970276, 'final_val_accuracy': 0.2835463285446167}
+Saved /disk_code/code/fma_modified/dl_multilabel_results.json

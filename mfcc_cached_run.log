@@ -1,0 +1,161 @@
+Computing MFCCs for 25000 tracks with 8 workers...
+Ignoring 1486 (error: Command '['ffmpeg', '-i', './data/fma_medium/001/001486.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 5574 (error: Command '['ffmpeg', '-i', './data/fma_medium/005/005574.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+  500/25000 tracks (8.8 tracks/s)
+  1000/25000 tracks (17.6 tracks/s)
+  1500/25000 tracks (26.3 tracks/s)
+  2000/25000 tracks (35.1 tracks/s)
+  2500/25000 tracks (43.3 tracks/s)
+  3000/25000 tracks (51.9 tracks/s)
+  3500/25000 tracks (60.6 tracks/s)
+  4000/25000 tracks (68.9 tracks/s)
+  4500/25000 tracks (40.2 tracks/s)
+  5000/25000 tracks (44.2 tracks/s)
+  5500/25000 tracks (48.5 tracks/s)
+  6000/25000 tracks (52.2 tracks/s)
+  6500/25000 tracks (56.0 tracks/s)
+  7000/25000 tracks (60.0 tracks/s)
+  7500/25000 tracks (63.7 tracks/s)
+  8000/25000 tracks (67.9 tracks/s)
+Ignoring 65753 (error: Command '['ffmpeg', '-i', './data/fma_medium/065/065753.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+  8500/25000 tracks (50.5 tracks/s)
+  9000/25000 tracks (53.2 tracks/s)
+  9500/25000 tracks (55.6 tracks/s)
+  10000/25000 tracks (57.7 tracks/s)
+  10500/25000 tracks (60.5 tracks/s)
+  11000/25000 tracks (63.4 tracks/s)
+  11500/25000 tracks (65.6 tracks/s)
+  12000/25000 tracks (67.5 tracks/s)
+Ignoring 80391 (error: Command '['ffmpeg', '-i', './data/fma_medium/080/080391.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 98558 (error: Command '['ffmpeg', '-i', './data/fma_medium/098/098558.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 98559 (error: Command '['ffmpeg', '-i', './data/fma_medium/098/098559.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 98560 (error: Command '['ffmpeg', '-i', './data/fma_medium/098/098560.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 98571 (error: Command '['ffmpeg', '-i', './data/fma_medium/098/098571.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 99134 (error: Command '['ffmpeg', '-i', './data/fma_medium/099/099134.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+  12500/25000 tracks (55.3 tracks/s)
+  13000/25000 tracks (57.4 tracks/s)
+  13500/25000 tracks (59.3 tracks/s)
+  14000/25000 tracks (61.0 tracks/s)
+  14500/25000 tracks (63.0 tracks/s)
+  15000/25000 tracks (64.6 tracks/s)
+  15500/25000 tracks (66.4 tracks/s)
+  16000/25000 tracks (68.3 tracks/s)
+Ignoring 105247 (error: Command '['ffmpeg', '-i', './data/fma_medium/105/105247.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 108925 (error: Command '['ffmpeg', '-i', './data/fma_medium/108/108925.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+  16500/25000 tracks (58.5 tracks/s)
+  17000/25000 tracks (60.0 tracks/s)
+  17500/25000 tracks (61.6 tracks/s)
+  18000/25000 tracks (62.9 tracks/s)
+  18500/25000 tracks (64.1 tracks/s)
+  19000/25000 tracks (65.5 tracks/s)
+  19500/25000 tracks (67.0 tracks/s)
+  20000/25000 tracks (68.6 tracks/s)
+Ignoring 126981 (error: Command '['ffmpeg', '-i', './data/fma_medium/126/126981.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 143992 (error: Command '['ffmpeg', '-i', './data/fma_medium/143/143992.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+Ignoring 127336 (error: Command '['ffmpeg', '-i', './data/fma_medium/127/127336.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+  20500/25000 tracks (60.4 tracks/s)
+  21000/25000 tracks (61.4 tracks/s)
+  21500/25000 tracks (62.7 tracks/s)
+Ignoring 133297 (error: Command '['ffmpeg', '-i', './data/fma_medium/133/133297.mp3', '-f', 's16le', '-acodec', 'pcm_s16le', '-ac', '1', '-ar', '22050', '-']' returned non-zero exit status 183.)
+  22000/25000 tracks (63.8 tracks/s)
+  22500/25000 tracks (65.1 tracks/s)
+  23000/25000 tracks (66.4 tracks/s)
+  23500/25000 tracks (67.2 tracks/s)
+  24000/25000 tracks (68.6 tracks/s)
+  24500/25000 tracks (65.4 tracks/s)
+  25000/25000 tracks (66.6 tracks/s)
+MFCC cache written to /disk_code/code/fma_modified/data/mfcc_medium.npy (3.36 GB)
+Valid tracks: 24985/25000
+Train (19909, 13, 2582), val (2504, 13, 2582), test (2572, 13, 2582); shape (13, 2582)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796519906.263107 4017627 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/stu/anaconda3/envs/fma/lib/python3.13/site-packages/keras/src/layers/reshaping/reshape.py:39: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+I0000 00:00:1796519908.013826 4017627 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 46501 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4090, pci bus id: 0000:01:00.0, compute capability: 8.9
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ reshape (Reshape)               │ (None, 13, 2582, 1)    │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d (Conv2D)                 │ (None, 1, 644, 3)      │           393 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation (Activation)         │ (None, 1, 644, 3)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 1, 159, 15)     │           465 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_1 (Activation)       │ (None, 1, 159, 15)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 1, 38, 65)      │         9,815 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_2 (Activation)       │ (None, 1, 38, 65)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 2470)           │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 16)             │        39,536 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_3 (Activation)       │ (None, 16)             │             0 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 50,209 (196.13 KB)
+ Trainable params: 50,209 (196.13 KB)
+ Non-trainable params: 0 (0.00 B)
+W0000 00:00:1796519909.562412 4017627 cpu_allocator_impl.cc:174] Allocation of 2673061976 exceeds 10% of free system memory.
+W0000 00:00:1796519910.678202 4017627 cpu_allocator_impl.cc:174] Allocation of 2673061976 exceeds 10% of free system memory.
+Epoch 1/20
+I0000 00:00:1796519911.796238 4017627 service.cc:154] XLA service 0x5590bb71e180 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1796519911.796266 4017627 service.cc:170]   StreamExecutor [0]: NVIDIA GeForce RTX 4090, Compute Capability 8.9 (Driver: 13.0.0[580.126.9]; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.29.0)
+I0000 00:00:1796519911.808324 4017627 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1796519911.892271 4017627 cuda_dnn.cc:442] Loaded cuDNN version 92900
+I0000 00:00:1796519912.874035 4017627 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+1245/1245 - 5s - 4ms/step - accuracy: 0.2946 - loss: 2.3083 - val_accuracy: 0.3742 - val_loss: 1.9922
+Epoch 2/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.3764 - loss: 1.9612 - val_accuracy: 0.4221 - val_loss: 1.9315
+Epoch 3/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4039 - loss: 1.8914 - val_accuracy: 0.4293 - val_loss: 1.8741
+Epoch 4/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4153 - loss: 1.8446 - val_accuracy: 0.4381 - val_loss: 1.8540
+Epoch 5/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4317 - loss: 1.8067 - val_accuracy: 0.4453 - val_loss: 1.8326
+Epoch 6/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4433 - loss: 1.7714 - val_accuracy: 0.4457 - val_loss: 1.8208
+Epoch 7/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4487 - loss: 1.7406 - val_accuracy: 0.4397 - val_loss: 1.8373
+Epoch 8/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4579 - loss: 1.7137 - val_accuracy: 0.4413 - val_loss: 1.8237
+Epoch 9/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4613 - loss: 1.6908 - val_accuracy: 0.4433 - val_loss: 1.8096
+Epoch 10/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4678 - loss: 1.6699 - val_accuracy: 0.4473 - val_loss: 1.8235
+Epoch 11/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4708 - loss: 1.6534 - val_accuracy: 0.4525 - val_loss: 1.8151
+Epoch 12/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4766 - loss: 1.6345 - val_accuracy: 0.4421 - val_loss: 1.8767
+Epoch 13/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4820 - loss: 1.6162 - val_accuracy: 0.4461 - val_loss: 1.8501
+Epoch 14/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4867 - loss: 1.5983 - val_accuracy: 0.4581 - val_loss: 1.8334
+Epoch 15/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.4926 - loss: 1.5846 - val_accuracy: 0.4621 - val_loss: 1.8193
+Epoch 16/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.5003 - loss: 1.5648 - val_accuracy: 0.4661 - val_loss: 1.8239
+Epoch 17/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.5039 - loss: 1.5502 - val_accuracy: 0.4692 - val_loss: 1.8408
+Epoch 18/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.5096 - loss: 1.5302 - val_accuracy: 0.4617 - val_loss: 1.8863
+Epoch 19/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.5125 - loss: 1.5112 - val_accuracy: 0.4621 - val_loss: 1.8795
+Epoch 20/20
+1245/1245 - 2s - 1ms/step - accuracy: 0.5201 - loss: 1.4911 - val_accuracy: 0.4641 - val_loss: 1.9252
+Test loss: 2.0330, test accuracy: 45.53%
+{
+  "test_loss": 2.0329813957214355,
+  "test_accuracy": 0.45528772473335266,
+  "train_samples": 19909,
+  "val_samples": 2504,
+  "test_samples": 2572,
+  "epochs": 20,
+  "batch_size": 16,
+  "workers": 8,
+  "cache": "/disk_code/code/fma_modified/data/mfcc_medium.npy"
+}

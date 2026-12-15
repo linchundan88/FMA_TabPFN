@@ -1,0 +1,32 @@
+Training single-label TabPFN-3.5...
+TabPFN-3.5 trained in 11.7s
+SVCrbf baseline trained in 37.6s
+
+=== Single-label: TabPFN-3.5 vs original best SVCrbf ===
+A: TabPFN-3.5  accuracy=65.37%
+B: SVCrbf  accuracy=63.39%
+difference (A-B): +1.9821 percentage points, 95% CI [+0.6986, +3.1481]
+McNemar table: both correct=1531, A only=151, B only=100, both wrong=791
+McNemar exact p=0.0015; chi2 p=0.0016
+Significant at 0.05: YES
+
+Training multi-label TabPFN-3.5...
+    TabPFN multi-label: fitting 151 labels
+    TabPFN multi-label: 25/151 labels
+    TabPFN multi-label: 50/151 labels
+    TabPFN multi-label: 75/151 labels
+    TabPFN multi-label: 100/151 labels
+    TabPFN multi-label: 125/151 labels
+    TabPFN multi-label: 150/151 labels
+TabPFN-3.5 multi-label trained in 1637.1s
+MLP1 baseline trained in 14.1s
+
+=== Multi-label: TabPFN-3.5 vs original best MLP1 ===
+A: TabPFN-3.5  accuracy=15.55%
+B: MLP1  accuracy=14.50%
+difference (A-B): +1.0494 percentage points, 95% CI [-0.1943, +2.3319]
+McNemar table: both correct=247, A only=153, B only=126, both wrong=2047
+McNemar exact p=0.1194; chi2 p=0.1196
+Significant at 0.05: NO
+
+Saved /disk_code/code/fma_modified/my_statistic_tests_results.json

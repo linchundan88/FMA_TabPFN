@@ -1,0 +1,169 @@
+19922 training, 2505 validation, 2573 testing
+Models: XGB, LGBM, HGB, ET, CatBoost, TabPFN
+TabPFN: device=auto subsample=10000 n_estimators=auto multi_label=False
+Evaluating 18 feature sets with 1 workers.
+  chroma_cens | XGB (84 features, cached)
+  chroma_cens | LGBM (84 features)
+    score=42.52% time=20.3s
+  chroma_cens | HGB (84 features, cached)
+  chroma_cens | ET (84 features, cached)
+  chroma_cens | CatBoost (84 features, cached)
+  chroma_cens | TabPFN (84 features, cached)
+finished chroma_cens
+  chroma_cqt | XGB (84 features, cached)
+  chroma_cqt | LGBM (84 features)
+    score=44.93% time=17.7s
+  chroma_cqt | HGB (84 features, cached)
+  chroma_cqt | ET (84 features, cached)
+  chroma_cqt | CatBoost (84 features, cached)
+  chroma_cqt | TabPFN (84 features, cached)
+finished chroma_cqt
+  chroma_stft | XGB (84 features, cached)
+  chroma_stft | LGBM (84 features)
+    score=49.44% time=17.6s
+  chroma_stft | HGB (84 features, cached)
+  chroma_stft | ET (84 features, cached)
+  chroma_stft | CatBoost (84 features, cached)
+  chroma_stft | TabPFN (84 features, cached)
+finished chroma_stft
+  mfcc | XGB (140 features, cached)
+  mfcc | LGBM (140 features)
+    score=59.66% time=32.6s
+  mfcc | HGB (140 features, cached)
+  mfcc | ET (140 features, cached)
+  mfcc | CatBoost (140 features, cached)
+  mfcc | TabPFN (140 features, cached)
+finished mfcc
+  rmse | XGB (7 features, cached)
+  rmse | LGBM (7 features)
+    score=40.26% time=4.5s
+  rmse | HGB (7 features, cached)
+  rmse | ET (7 features, cached)
+  rmse | CatBoost (7 features, cached)
+  rmse | TabPFN (7 features, cached)
+finished rmse
+  spectral_bandwidth | XGB (7 features, cached)
+  spectral_bandwidth | LGBM (7 features)
+    score=44.50% time=4.5s
+  spectral_bandwidth | HGB (7 features, cached)
+  spectral_bandwidth | ET (7 features, cached)
+  spectral_bandwidth | CatBoost (7 features, cached)
+  spectral_bandwidth | TabPFN (7 features, cached)
+finished spectral_bandwidth
+  spectral_centroid | XGB (7 features, cached)
+  spectral_centroid | LGBM (7 features)
+    score=47.73% time=4.6s
+  spectral_centroid | HGB (7 features, cached)
+  spectral_centroid | ET (7 features, cached)
+  spectral_centroid | CatBoost (7 features, cached)
+  spectral_centroid | TabPFN (7 features, cached)
+finished spectral_centroid
+  spectral_contrast | XGB (49 features, cached)
+  spectral_contrast | LGBM (49 features)
+    score=54.72% time=13.0s
+  spectral_contrast | HGB (49 features, cached)
+  spectral_contrast | ET (49 features, cached)
+  spectral_contrast | CatBoost (49 features, cached)
+  spectral_contrast | TabPFN (49 features, cached)
+finished spectral_contrast
+  spectral_rolloff | XGB (7 features, cached)
+  spectral_rolloff | LGBM (7 features)
+    score=47.88% time=4.5s
+  spectral_rolloff | HGB (7 features, cached)
+  spectral_rolloff | ET (7 features, cached)
+  spectral_rolloff | CatBoost (7 features, cached)
+  spectral_rolloff | TabPFN (7 features, cached)
+finished spectral_rolloff
+  tonnetz | XGB (42 features, cached)
+  tonnetz | LGBM (42 features)
+    score=43.92% time=11.6s
+  tonnetz | HGB (42 features, cached)
+  tonnetz | ET (42 features, cached)
+  tonnetz | CatBoost (42 features, cached)
+  tonnetz | TabPFN (42 features, cached)
+finished tonnetz
+  zcr | XGB (7 features, cached)
+  zcr | LGBM (7 features)
+    score=44.89% time=4.5s
+  zcr | HGB (7 features, cached)
+  zcr | ET (7 features, cached)
+  zcr | CatBoost (7 features, cached)
+  zcr | TabPFN (7 features, cached)
+finished zcr
+  mfcc/contrast | XGB (189 features, cached)
+  mfcc/contrast | LGBM (189 features)
+    score=61.68% time=43.8s
+  mfcc/contrast | HGB (189 features, cached)
+  mfcc/contrast | ET (189 features, cached)
+  mfcc/contrast | CatBoost (189 features, cached)
+  mfcc/contrast | TabPFN (189 features, cached)
+finished mfcc/contrast
+  mfcc/contrast/chroma | XGB (273 features, cached)
+  mfcc/contrast/chroma | LGBM (273 features)
+    score=62.50% time=63.8s
+  mfcc/contrast/chroma | HGB (273 features, cached)
+  mfcc/contrast/chroma | ET (273 features, cached)
+  mfcc/contrast/chroma | CatBoost (273 features, cached)
+  mfcc/contrast/chroma | TabPFN (273 features, cached)
+finished mfcc/contrast/chroma
+  mfcc/contrast/centroid | XGB (196 features, cached)
+  mfcc/contrast/centroid | LGBM (196 features)
+    score=61.68% time=45.6s
+  mfcc/contrast/centroid | HGB (196 features, cached)
+  mfcc/contrast/centroid | ET (196 features, cached)
+  mfcc/contrast/centroid | CatBoost (196 features, cached)
+  mfcc/contrast/centroid | TabPFN (196 features, cached)
+finished mfcc/contrast/centroid
+  mfcc/contrast/chroma/centroid | XGB (280 features, cached)
+  mfcc/contrast/chroma/centroid | LGBM (280 features)
+    score=62.38% time=65.5s
+  mfcc/contrast/chroma/centroid | HGB (280 features, cached)
+  mfcc/contrast/chroma/centroid | ET (280 features, cached)
+  mfcc/contrast/chroma/centroid | CatBoost (280 features, cached)
+  mfcc/contrast/chroma/centroid | TabPFN (280 features, cached)
+finished mfcc/contrast/chroma/centroid
+  mfcc/contrast/chroma/centroid/tonnetz | XGB (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | LGBM (322 features)
+    score=62.42% time=76.5s
+  mfcc/contrast/chroma/centroid/tonnetz | HGB (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | ET (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | CatBoost (322 features, cached)
+  mfcc/contrast/chroma/centroid/tonnetz | TabPFN (322 features, cached)
+finished mfcc/contrast/chroma/centroid/tonnetz
+  mfcc/contrast/chroma/centroid/zcr | XGB (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | LGBM (287 features)
+    score=62.84% time=67.8s
+  mfcc/contrast/chroma/centroid/zcr | HGB (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | ET (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | CatBoost (287 features, cached)
+  mfcc/contrast/chroma/centroid/zcr | TabPFN (287 features, cached)
+finished mfcc/contrast/chroma/centroid/zcr
+  all_non-echonest | XGB (518 features, cached)
+  all_non-echonest | LGBM (518 features)
+    score=62.61% time=121.5s
+  all_non-echonest | HGB (518 features, cached)
+  all_non-echonest | ET (518 features, cached)
+  all_non-echonest | CatBoost (518 features, cached)
+  all_non-echonest | TabPFN (518 features, cached)
+finished all_non-echonest
+
+=== single-label results ===
+chroma_cens                                   TabPFN   48.81%
+chroma_cqt                                    TabPFN   48.78%
+chroma_stft                                   TabPFN   53.98%
+mfcc                                          TabPFN   63.23%
+rmse                                          TabPFN   41.24%
+spectral_bandwidth                            TabPFN   45.86%
+spectral_centroid                             TabPFN   48.50%
+spectral_contrast                             TabPFN   57.02%
+spectral_rolloff                              TabPFN   48.43%
+tonnetz                                       TabPFN   46.44%
+zcr                                           TabPFN   47.77%
+mfcc/contrast                                 TabPFN   64.87%
+mfcc/contrast/chroma                          TabPFN   64.17%
+mfcc/contrast/centroid                        TabPFN   64.63%
+mfcc/contrast/chroma/centroid                 TabPFN   64.90%
+mfcc/contrast/chroma/centroid/tonnetz         TabPFN   64.98%
+mfcc/contrast/chroma/centroid/zcr             TabPFN   65.37%
+all_non-echonest                              TabPFN   64.63%
+Overall best: TabPFN on mfcc/contrast/chroma/centroid/zcr

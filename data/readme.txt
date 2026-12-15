@@ -1,0 +1,1 @@
+The data used in this code repository can be downloaded from the URL provided in the article “FMA: A Dataset for Music Analysis,” published in the Proceedings of the 18th International Society for Music Information Retrieval Conference, or from the code repository at https://github.com/mdeff/fma.
