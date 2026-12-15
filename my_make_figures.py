@@ -259,6 +259,9 @@ def make_fig3_statistical_tests():
     ax.set_yticklabels([row[0] for row in rows], fontsize=8)
     ax.set_xlabel('Accuracy difference (percentage points), 95% CI')
     ax.set_xlim(-1.5, 5.0)
+    # Leave enough vertical padding so the two-line annotations on the
+    # bottom row stay clear of the x-axis.
+    ax.set_ylim(-0.65, len(rows) - 0.35)
     ax.grid(axis='x', alpha=0.25)
     _save(fig, 'fig3_statistical_tests.png')
 
